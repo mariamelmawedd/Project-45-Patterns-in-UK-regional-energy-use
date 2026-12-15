@@ -1,0 +1,793 @@
+year,region_code,region,country,fuel,sector,meters_thousands,consumption_gwh
+2005,E12000001,"North East",England,Electricity,Domestic,1170.117,4548.256908
+2005,E12000002,"North West",England,Electricity,Domestic,2910.574,13177.29872
+2005,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2269.004,9803.55054
+2005,E12000004,"East Midlands",England,Electricity,Domestic,1911.397,8643.940705
+2005,E12000005,"West Midlands",England,Electricity,Domestic,2130.54,10315.15396
+2005,E12000006,East,England,Electricity,Domestic,2440.146,12081.15933
+2005,E12000007,London,England,Electricity,Domestic,3248.592,13885.20594
+2005,E12000008,"South East",England,Electricity,Domestic,3551.823,17357.61265
+2005,E12000009,"South West",England,Electricity,Domestic,2297.777,11455.26185
+2005,W92000004,Wales,Wales,Electricity,Domestic,1316.723,5655.512524
+2005,S92000003,Scotland,Scotland,Electricity,Domestic,2675.722,12391.50234
+2006,E12000001,"North East",England,Electricity,Domestic,1173.785,4494.073764
+2006,E12000002,"North West",England,Electricity,Domestic,3064.163,13110.64818
+2006,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2272.753,9564.316057
+2006,E12000004,"East Midlands",England,Electricity,Domestic,1927.675,8510.221412
+2006,E12000005,"West Midlands",England,Electricity,Domestic,2324.807,10436.20647
+2006,E12000006,East,England,Electricity,Domestic,2456.868,11973.36063
+2006,E12000007,London,England,Electricity,Domestic,3267.367,13700.84557
+2006,E12000008,"South East",England,Electricity,Domestic,3564.967,17041.13131
+2006,E12000009,"South West",England,Electricity,Domestic,2336.683,11181.07181
+2006,W92000004,Wales,Wales,Electricity,Domestic,1328.494,5599.776991
+2006,S92000003,Scotland,Scotland,Electricity,Domestic,2695.935,12116.55806
+2007,E12000001,"North East",England,Electricity,Domestic,1184.236,4429.838138
+2007,E12000002,"North West",England,Electricity,Domestic,3108.904,13138.79606
+2007,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2298.064,9376.592434
+2007,E12000004,"East Midlands",England,Electricity,Domestic,1957.139,8517.647309
+2007,E12000005,"West Midlands",England,Electricity,Domestic,2347.907,10407.20893
+2007,E12000006,East,England,Electricity,Domestic,2488.814,11933.83748
+2007,E12000007,London,England,Electricity,Domestic,3310.019,13773.69572
+2007,E12000008,"South East",England,Electricity,Domestic,3581.401,16980.74938
+2007,E12000009,"South West",England,Electricity,Domestic,2336.745,11039.39803
+2007,W92000004,Wales,Wales,Electricity,Domestic,1303.048,5398.913634
+2007,S92000003,Scotland,Scotland,Electricity,Domestic,2720.96,12001.26829
+2008,E12000001,"North East",England,Electricity,Domestic,1178.447,4223.665105
+2008,E12000002,"North West",England,Electricity,Domestic,3063.101,12417.12223
+2008,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2303.828,8899.500465
+2008,E12000004,"East Midlands",England,Electricity,Domestic,1957.671,8095.484989
+2008,E12000005,"West Midlands",England,Electricity,Domestic,2339.073,9902.674425
+2008,E12000006,East,England,Electricity,Domestic,2494.491,11321.17091
+2008,E12000007,London,England,Electricity,Domestic,3327.063,13410.03818
+2008,E12000008,"South East",England,Electricity,Domestic,3634.666,16513.2827
+2008,E12000009,"South West",England,Electricity,Domestic,2372.894,10633.80625
+2008,W92000004,Wales,Wales,Electricity,Domestic,1338.548,5307.163551
+2008,S92000003,Scotland,Scotland,Electricity,Domestic,2732.904,11577.66503
+2009,E12000001,"North East",England,Electricity,Domestic,1187.384,4241.089505
+2009,E12000002,"North West",England,Electricity,Domestic,3117.209,12511.35865
+2009,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2321.149,8934.275872
+2009,E12000004,"East Midlands",England,Electricity,Domestic,1964.303,8026.640774
+2009,E12000005,"West Midlands",England,Electricity,Domestic,2352.79,9857.959254
+2009,E12000006,East,England,Electricity,Domestic,2516.172,11219.55787
+2009,E12000007,London,England,Electricity,Domestic,3357.526,13370.98474
+2009,E12000008,"South East",England,Electricity,Domestic,3672.145,16441.79049
+2009,E12000009,"South West",England,Electricity,Domestic,2397.59,10663.75095
+2009,W92000004,Wales,Wales,Electricity,Domestic,1360.607,5321.615969
+2009,S92000003,Scotland,Scotland,Electricity,Domestic,2732.079,11434.82701
+2010,E12000001,"North East",England,Electricity,Domestic,1192.89,4250.173495
+2010,E12000002,"North West",England,Electricity,Domestic,3134.206,12555.00072
+2010,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2332.16,8999.615595
+2010,E12000004,"East Midlands",England,Electricity,Domestic,1976.299,8109.448507
+2010,E12000005,"West Midlands",England,Electricity,Domestic,2363.732,9912.928897
+2010,E12000006,East,England,Electricity,Domestic,2534.895,11360.5076
+2010,E12000007,London,England,Electricity,Domestic,3377.617,13468.49445
+2010,E12000008,"South East",England,Electricity,Domestic,3698.604,16538.23431
+2010,E12000009,"South West",England,Electricity,Domestic,2414.513,10668.6109
+2010,W92000004,Wales,Wales,Electricity,Domestic,1369.129,5361.142616
+2010,S92000003,Scotland,Scotland,Electricity,Domestic,2741.839,11371.93115
+2011,E12000001,"North East",England,Electricity,Domestic,1195.072,4209.401683
+2011,E12000002,"North West",England,Electricity,Domestic,3139.394,12405.70725
+2011,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2338.249,8883.637622
+2011,E12000004,"East Midlands",England,Electricity,Domestic,1984.663,7984.539995
+2011,E12000005,"West Midlands",England,Electricity,Domestic,2371.013,9747.094163
+2011,E12000006,East,England,Electricity,Domestic,2547.21,11193.43515
+2011,E12000007,London,England,Electricity,Domestic,3396.095,13373.9108
+2011,E12000008,"South East",England,Electricity,Domestic,3712.418,16361.08551
+2011,E12000009,"South West",England,Electricity,Domestic,2429.111,10489.15769
+2011,W92000004,Wales,Wales,Electricity,Domestic,1374.948,5287.016762
+2011,S92000003,Scotland,Scotland,Electricity,Domestic,2746.996,11150.02476
+2012,E12000001,"North East",England,Electricity,Domestic,1196.653,4138.294161
+2012,E12000002,"North West",England,Electricity,Domestic,3143.971,12172.71008
+2012,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2342.765,8740.433361
+2012,E12000004,"East Midlands",England,Electricity,Domestic,1992.446,7877.7749
+2012,E12000005,"West Midlands",England,Electricity,Domestic,2379.017,9599.585134
+2012,E12000006,East,England,Electricity,Domestic,2561.628,11126.39167
+2012,E12000007,London,England,Electricity,Domestic,3420.407,13275.35697
+2012,E12000008,"South East",England,Electricity,Domestic,3737.119,16288.66802
+2012,E12000009,"South West",England,Electricity,Domestic,2445.255,10468.19805
+2012,W92000004,Wales,Wales,Electricity,Domestic,1380.664,5229.005272
+2012,S92000003,Scotland,Scotland,Electricity,Domestic,2761.133,10958.46627
+2013,E12000001,"North East",England,Electricity,Domestic,1198.977,4102.057387
+2013,E12000002,"North West",England,Electricity,Domestic,3152.769,11976.75716
+2013,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2348.437,8602.849972
+2013,E12000004,"East Midlands",England,Electricity,Domestic,2002.892,7770.363873
+2013,E12000005,"West Midlands",England,Electricity,Domestic,2388.225,9494.127402
+2013,E12000006,East,England,Electricity,Domestic,2573.964,10956.30264
+2013,E12000007,London,England,Electricity,Domestic,3439.923,13101.74737
+2013,E12000008,"South East",England,Electricity,Domestic,3754.967,16058.24034
+2013,E12000009,"South West",England,Electricity,Domestic,2459.698,10345.62942
+2013,W92000004,Wales,Wales,Electricity,Domestic,1386.286,5179.510281
+2013,S92000003,Scotland,Scotland,Electricity,Domestic,2765.345,10652.60392
+2014,E12000001,"North East",England,Electricity,Domestic,1206.667,4101.718563
+2014,E12000002,"North West",England,Electricity,Domestic,3170.871,12031.90767
+2014,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2361.913,8649.192944
+2014,E12000004,"East Midlands",England,Electricity,Domestic,2017.416,7790.423882
+2014,E12000005,"West Midlands",England,Electricity,Domestic,2402.212,9544.137022
+2014,E12000006,East,England,Electricity,Domestic,2591.92,11056.48507
+2014,E12000007,London,England,Electricity,Domestic,3469.035,13226.32865
+2014,E12000008,"South East",England,Electricity,Domestic,3781.398,16164.79822
+2014,E12000009,"South West",England,Electricity,Domestic,2478.588,10395.60547
+2014,W92000004,Wales,Wales,Electricity,Domestic,1392.76,5189.270992
+2014,S92000003,Scotland,Scotland,Electricity,Domestic,2760.83,10763.06688
+2015,E12000001,"North East",England,Electricity,Domestic,1197.434,4084.19308
+2015,E12000002,"North West",England,Electricity,Domestic,3153.381,11943.88093
+2015,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2344.428,8574.971883
+2015,E12000004,"East Midlands",England,Electricity,Domestic,2014.134,7852.072135
+2015,E12000005,"West Midlands",England,Electricity,Domestic,2399.092,9514.882711
+2015,E12000006,East,England,Electricity,Domestic,2587.974,11056.05664
+2015,E12000007,London,England,Electricity,Domestic,3454.004,13051.4462
+2015,E12000008,"South East",England,Electricity,Domestic,3779.834,16102.3538
+2015,E12000009,"South West",England,Electricity,Domestic,2474.114,10406.64428
+2015,W92000004,Wales,Wales,Electricity,Domestic,1379.07,5176.933352
+2015,S92000003,Scotland,Scotland,Electricity,Domestic,2716.65,10539.48995
+2016,E12000001,"North East",England,Electricity,Domestic,1203.523,3971.024784
+2016,E12000002,"North West",England,Electricity,Domestic,3173.207,11620.92306
+2016,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2359.273,8398.299231
+2016,E12000004,"East Midlands",England,Electricity,Domestic,2029.777,7727.567839
+2016,E12000005,"West Midlands",England,Electricity,Domestic,2416.042,9357.894687
+2016,E12000006,East,England,Electricity,Domestic,2608.267,10961.38631
+2016,E12000007,London,England,Electricity,Domestic,3491.227,12946.45607
+2016,E12000008,"South East",England,Electricity,Domestic,3814.935,15905.80415
+2016,E12000009,"South West",England,Electricity,Domestic,2497.662,10249.10664
+2016,W92000004,Wales,Wales,Electricity,Domestic,1387.386,5035.21013
+2016,S92000003,Scotland,Scotland,Electricity,Domestic,2725.055,10213.07117
+2017,E12000001,"North East",England,Electricity,Domestic,1210.243,3872.296276
+2017,E12000002,"North West",England,Electricity,Domestic,3193.253,11526.0138
+2017,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2371.154,8311.878868
+2017,E12000004,"East Midlands",England,Electricity,Domestic,2041.879,7711.629685
+2017,E12000005,"West Midlands",England,Electricity,Domestic,2431.854,9262.902074
+2017,E12000006,East,England,Electricity,Domestic,2627.006,10871.24388
+2017,E12000007,London,England,Electricity,Domestic,3519.616,12802.76161
+2017,E12000008,"South East",England,Electricity,Domestic,3847.643,15754.65875
+2017,E12000009,"South West",England,Electricity,Domestic,2518.394,10167.70046
+2017,W92000004,Wales,Wales,Electricity,Domestic,1393.499,4977.026759
+2017,S92000003,Scotland,Scotland,Electricity,Domestic,2730.8,10069.17045
+2018,E12000001,"North East",England,Electricity,Domestic,1218.167,3772.966
+2018,E12000002,"North West",England,Electricity,Domestic,3220.952,11219.60495
+2018,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2386.486,8129.669808
+2018,E12000004,"East Midlands",England,Electricity,Domestic,2059.873,7572.162085
+2018,E12000005,"West Midlands",England,Electricity,Domestic,2452.194,9081.153598
+2018,E12000006,East,England,Electricity,Domestic,2653.517,10675.72079
+2018,E12000007,London,England,Electricity,Domestic,3553.331,12611.42834
+2018,E12000008,"South East",England,Electricity,Domestic,3882.914,15488.12393
+2018,E12000009,"South West",England,Electricity,Domestic,2539.655,9971.12672
+2018,W92000004,Wales,Wales,Electricity,Domestic,1402.812,4880.934705
+2018,S92000003,Scotland,Scotland,Electricity,Domestic,2738.994,9727.271731
+2019,E12000001,"North East",England,Electricity,Domestic,1226.629,3764.323046
+2019,E12000002,"North West",England,Electricity,Domestic,3250.821,11180.59408
+2019,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2404.668,8125.920871
+2019,E12000004,"East Midlands",England,Electricity,Domestic,2078.499,7544.32467
+2019,E12000005,"West Midlands",England,Electricity,Domestic,2473.112,9038.712378
+2019,E12000006,East,England,Electricity,Domestic,2681.627,10666.52894
+2019,E12000007,London,England,Electricity,Domestic,3589.813,12553.29792
+2019,E12000008,"South East",England,Electricity,Domestic,3924.062,15522.84431
+2019,E12000009,"South West",England,Electricity,Domestic,2563.514,9980.59734
+2019,W92000004,Wales,Wales,Electricity,Domestic,1412.278,4865.138203
+2019,S92000003,Scotland,Scotland,Electricity,Domestic,2750.245,9635.019402
+2020,E12000001,"North East",England,Electricity,Domestic,1234.793,3961.87097
+2020,E12000002,"North West",England,Electricity,Domestic,3277.617,11818.02073
+2020,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2417.532,8567.728253
+2020,E12000004,"East Midlands",England,Electricity,Domestic,2097.156,8014.401689
+2020,E12000005,"West Midlands",England,Electricity,Domestic,2491.486,9524.07686
+2020,E12000006,East,England,Electricity,Domestic,2705.686,11360.77302
+2020,E12000007,London,England,Electricity,Domestic,3616.024,13134.81004
+2020,E12000008,"South East",England,Electricity,Domestic,3960.88,16495.12903
+2020,E12000009,"South West",England,Electricity,Domestic,2585.171,10530.68409
+2020,W92000004,Wales,Wales,Electricity,Domestic,1420.589,5112.422197
+2020,S92000003,Scotland,Scotland,Electricity,Domestic,2760.897,10036.57658
+2021,E12000001,"North East",England,Electricity,Domestic,1244.34,3751.230932
+2021,E12000002,"North West",England,Electricity,Domestic,3307.927,11205.53135
+2021,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2439.207,8129.635646
+2021,E12000004,"East Midlands",England,Electricity,Domestic,2118.72,7561.308811
+2021,E12000005,"West Midlands",England,Electricity,Domestic,2515.081,9001.922367
+2021,E12000006,East,England,Electricity,Domestic,2735.09,10689.35401
+2021,E12000007,London,England,Electricity,Domestic,3651.698,12413.77839
+2021,E12000008,"South East",England,Electricity,Domestic,4000.22,15591.36903
+2021,E12000009,"South West",England,Electricity,Domestic,2610.04,9897.578052
+2021,W92000004,Wales,Wales,Electricity,Domestic,1429.924,4816.525928
+2021,S92000003,Scotland,Scotland,Electricity,Domestic,2780.812,9460.720886
+2022,E12000001,"North East",England,Electricity,Domestic,1252.02,3450.217526
+2022,E12000002,"North West",England,Electricity,Domestic,3329.849,10261.46668
+2022,E12000003,"Yorkshire and The Humber",England,Electricity,Domestic,2450.009,7392.566411
+2022,E12000004,"East Midlands",England,Electricity,Domestic,2140.287,6921.624006
+2022,E12000005,"West Midlands",England,Electricity,Domestic,2533.079,8245.908326
+2022,E12000006,East,England,Electricity,Domestic,2763.401,9793.101587
+2022,E12000007,London,England,Electricity,Domestic,3679.49,11683.95991
+2022,E12000008,"South East",England,Electricity,Domestic,4041.002,14342.43689
+2022,E12000009,"South West",England,Electricity,Domestic,2633.931,9072.190125
+2022,W92000004,Wales,Wales,Electricity,Domestic,1440.243,4366.617776
+2022,S92000003,Scotland,Scotland,Electricity,Domestic,2795.152,8603.831504
+2005,E12000001,"North East",England,Gas,Domestic,1037.403,20710.65816
+2005,E12000002,"North West",England,Gas,Domestic,2747.967,53390.87395
+2005,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,1989.97,39024.14324
+2005,E12000004,"East Midlands",England,Gas,Domestic,1620.786,31469.0213
+2005,E12000005,"West Midlands",England,Gas,Domestic,1984.918,37726.18951
+2005,E12000006,East,England,Gas,Domestic,1892.684,35684.43809
+2005,E12000007,London,England,Gas,Domestic,2901.378,52635.32822
+2005,E12000008,"South East",England,Gas,Domestic,2964.021,56299.96596
+2005,E12000009,"South West",England,Gas,Domestic,1642.748,28438.00153
+2005,W92000004,Wales,Wales,Gas,Domestic,1041.742,19888.66804
+2005,S92000003,Scotland,Scotland,Gas,Domestic,1762.762,35329.22149
+2006,E12000001,"North East",England,Gas,Domestic,1051.044,20018.1322
+2006,E12000002,"North West",England,Gas,Domestic,2763.985,51566.90036
+2006,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2021.327,37953.89899
+2006,E12000004,"East Midlands",England,Gas,Domestic,1648.55,30484.21008
+2006,E12000005,"West Midlands",England,Gas,Domestic,2013.379,36676.15832
+2006,E12000006,East,England,Gas,Domestic,1923.171,34679.30238
+2006,E12000007,London,England,Gas,Domestic,2923.45,50943.3979
+2006,E12000008,"South East",England,Gas,Domestic,3008.464,55120.7452
+2006,E12000009,"South West",England,Gas,Domestic,1686.001,27784.70275
+2006,W92000004,Wales,Wales,Gas,Domestic,1059.753,19598.52982
+2006,S92000003,Scotland,Scotland,Gas,Domestic,1784.502,34342.37171
+2007,E12000001,"North East",England,Gas,Domestic,1063.481,19452.70506
+2007,E12000002,"North West",England,Gas,Domestic,2798.573,50182.73503
+2007,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2045.005,37013.2967
+2007,E12000004,"East Midlands",England,Gas,Domestic,1676.326,29877.57415
+2007,E12000005,"West Midlands",England,Gas,Domestic,2035.305,35695.42975
+2007,E12000006,East,England,Gas,Domestic,1954.462,34167.75004
+2007,E12000007,London,England,Gas,Domestic,2951.986,49920.58502
+2007,E12000008,"South East",England,Gas,Domestic,3051.778,54319.18507
+2007,E12000009,"South West",England,Gas,Domestic,1715.605,27146.1507
+2007,W92000004,Wales,Wales,Gas,Domestic,1073.385,18837.49259
+2007,S92000003,Scotland,Scotland,Gas,Domestic,1833.977,34469.14623
+2008,E12000001,"North East",England,Gas,Domestic,1065.613,18603.78198
+2008,E12000002,"North West",England,Gas,Domestic,2805.841,48419.77612
+2008,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2049.541,35501.95407
+2008,E12000004,"East Midlands",England,Gas,Domestic,1683.752,28749.91881
+2008,E12000005,"West Midlands",England,Gas,Domestic,2040.858,34452.47133
+2008,E12000006,East,England,Gas,Domestic,1971.521,33014.78093
+2008,E12000007,London,England,Gas,Domestic,2970.467,48527.7546
+2008,E12000008,"South East",England,Gas,Domestic,3076.913,52375.82038
+2008,E12000009,"South West",England,Gas,Domestic,1732.792,26200.39528
+2008,W92000004,Wales,Wales,Gas,Domestic,1079.859,18254.64762
+2008,S92000003,Scotland,Scotland,Gas,Domestic,1847.885,33341.36675
+2009,E12000001,"North East",England,Gas,Domestic,1076.54,16918.32645
+2009,E12000002,"North West",England,Gas,Domestic,2824.408,44104.88788
+2009,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2074.293,32689.90588
+2009,E12000004,"East Midlands",England,Gas,Domestic,1705.428,26489.55934
+2009,E12000005,"West Midlands",England,Gas,Domestic,2059.856,31547.1614
+2009,E12000006,East,England,Gas,Domestic,1992.742,30755.54543
+2009,E12000007,London,England,Gas,Domestic,2981.954,44939.30515
+2009,E12000008,"South East",England,Gas,Domestic,3109.601,48311.16215
+2009,E12000009,"South West",England,Gas,Domestic,1761.789,24048.31582
+2009,W92000004,Wales,Wales,Gas,Domestic,1092.171,16586.57531
+2009,S92000003,Scotland,Scotland,Gas,Domestic,1885.286,30729.86146
+2010,E12000001,"North East",England,Gas,Domestic,1080.768,16620.4536
+2010,E12000002,"North West",England,Gas,Domestic,2833.501,43159.85557
+2010,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2083.114,32486.13364
+2010,E12000004,"East Midlands",England,Gas,Domestic,1714.82,26448.51543
+2010,E12000005,"West Midlands",England,Gas,Domestic,2068.149,31161.4495
+2010,E12000006,East,England,Gas,Domestic,2004.529,30751.22949
+2010,E12000007,London,England,Gas,Domestic,2987.734,44701.21924
+2010,E12000008,"South East",England,Gas,Domestic,3130.822,48158.25029
+2010,E12000009,"South West",England,Gas,Domestic,1779.916,23919.62063
+2010,W92000004,Wales,Wales,Gas,Domestic,1100.023,16141.7768
+2010,S92000003,Scotland,Scotland,Gas,Domestic,1905.222,30329.85587
+2011,E12000001,"North East",England,Gas,Domestic,1082.879,15615.63456
+2011,E12000002,"North West",England,Gas,Domestic,2846.496,40474.79982
+2011,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2090.237,30882.52062
+2011,E12000004,"East Midlands",England,Gas,Domestic,1725.961,25006.60404
+2011,E12000005,"West Midlands",England,Gas,Domestic,2076.485,29547.70241
+2011,E12000006,East,England,Gas,Domestic,2018.521,28852.48919
+2011,E12000007,London,England,Gas,Domestic,3001.96,42077.67783
+2011,E12000008,"South East",England,Gas,Domestic,3145.485,45344.75737
+2011,E12000009,"South West",England,Gas,Domestic,1792.018,22223.15532
+2011,W92000004,Wales,Wales,Gas,Domestic,1103.555,14997.07471
+2011,S92000003,Scotland,Scotland,Gas,Domestic,1922.357,28958.51331
+2012,E12000001,"North East",England,Gas,Domestic,1085.561,15667.68179
+2012,E12000002,"North West",England,Gas,Domestic,2863.783,40245.18963
+2012,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2094.304,30480.05587
+2012,E12000004,"East Midlands",England,Gas,Domestic,1733.875,24869.72849
+2012,E12000005,"West Midlands",England,Gas,Domestic,2080.491,29210.49182
+2012,E12000006,East,England,Gas,Domestic,2025.903,28804.19546
+2012,E12000007,London,England,Gas,Domestic,3003.95,41659.72605
+2012,E12000008,"South East",England,Gas,Domestic,3153.042,45345.48507
+2012,E12000009,"South West",England,Gas,Domestic,1807.016,22432.92261
+2012,W92000004,Wales,Wales,Gas,Domestic,1105.414,14905.24582
+2012,S92000003,Scotland,Scotland,Gas,Domestic,1944.451,28801.63188
+2013,E12000001,"North East",England,Gas,Domestic,1089.478,15301.27358
+2013,E12000002,"North West",England,Gas,Domestic,2876.018,39022.0627
+2013,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2103.108,29505.97129
+2013,E12000004,"East Midlands",England,Gas,Domestic,1745.256,24291.547
+2013,E12000005,"West Midlands",England,Gas,Domestic,2089.309,28394.57518
+2013,E12000006,East,England,Gas,Domestic,2040.34,28258.53409
+2013,E12000007,London,England,Gas,Domestic,3009.066,41064.81864
+2013,E12000008,"South East",England,Gas,Domestic,3168.797,44491.07605
+2013,E12000009,"South West",England,Gas,Domestic,1822.201,22098.80619
+2013,W92000004,Wales,Wales,Gas,Domestic,1111.176,14476.98115
+2013,S92000003,Scotland,Scotland,Gas,Domestic,1964.904,28073.05593
+2014,E12000001,"North East",England,Gas,Domestic,1096.2,14942.45151
+2014,E12000002,"North West",England,Gas,Domestic,2891.862,38204.61389
+2014,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2114.105,29343.60497
+2014,E12000004,"East Midlands",England,Gas,Domestic,1760.071,24226.68975
+2014,E12000005,"West Midlands",England,Gas,Domestic,2101.324,28183.14784
+2014,E12000006,East,England,Gas,Domestic,2057.784,27858.77185
+2014,E12000007,London,England,Gas,Domestic,3014.889,40289.76052
+2014,E12000008,"South East",England,Gas,Domestic,3187.282,44188.37511
+2014,E12000009,"South West",England,Gas,Domestic,1838.554,21838.92836
+2014,W92000004,Wales,Wales,Gas,Domestic,1116.594,14262.8996
+2014,S92000003,Scotland,Scotland,Gas,Domestic,1979.737,27699.51306
+2015,E12000001,"North East",England,Gas,Domestic,1092.238,14790.71181
+2015,E12000002,"North West",England,Gas,Domestic,2865.111,37425.74064
+2015,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2099.213,29061.68387
+2015,E12000004,"East Midlands",England,Gas,Domestic,1757.614,23853.64961
+2015,E12000005,"West Midlands",England,Gas,Domestic,2088.887,27949.10686
+2015,E12000006,East,England,Gas,Domestic,2055.598,28050.5219
+2015,E12000007,London,England,Gas,Domestic,2965.622,40033.26523
+2015,E12000008,"South East",England,Gas,Domestic,3183.382,43924.02635
+2015,E12000009,"South West",England,Gas,Domestic,1841.571,21764.68149
+2015,W92000004,Wales,Wales,Gas,Domestic,1109.862,13847.05935
+2015,S92000003,Scotland,Scotland,Gas,Domestic,1987.19,27474.97804
+2016,E12000001,"North East",England,Gas,Domestic,1098.99,14879.36402
+2016,E12000002,"North West",England,Gas,Domestic,2875.277,37633.20469
+2016,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2104.255,28883.03181
+2016,E12000004,"East Midlands",England,Gas,Domestic,1773.467,24097.20512
+2016,E12000005,"West Midlands",England,Gas,Domestic,2099.954,28306.72292
+2016,E12000006,East,England,Gas,Domestic,2076.119,28111.40567
+2016,E12000007,London,England,Gas,Domestic,2962.749,39925.41747
+2016,E12000008,"South East",England,Gas,Domestic,3221.872,44148.24321
+2016,E12000009,"South West",England,Gas,Domestic,1866.997,22019.2992
+2016,W92000004,Wales,Wales,Gas,Domestic,1117.732,13865.32211
+2016,S92000003,Scotland,Scotland,Gas,Domestic,2015.025,27642.2498
+2017,E12000001,"North East",England,Gas,Domestic,1118.169,15401.63109
+2017,E12000002,"North West",England,Gas,Domestic,2920.922,39148.96467
+2017,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2138.527,30015.64266
+2017,E12000004,"East Midlands",England,Gas,Domestic,1807.5,24913.04431
+2017,E12000005,"West Midlands",England,Gas,Domestic,2136.488,29348.72211
+2017,E12000006,East,England,Gas,Domestic,2110.149,29152.42141
+2017,E12000007,London,England,Gas,Domestic,2987.239,40888.84889
+2017,E12000008,"South East",England,Gas,Domestic,3274.45,45158.88575
+2017,E12000009,"South West",England,Gas,Domestic,1901.564,22784.79637
+2017,W92000004,Wales,Wales,Gas,Domestic,1133.769,14478.70778
+2017,S92000003,Scotland,Scotland,Gas,Domestic,2054.01,28527.52824
+2018,E12000001,"North East",England,Gas,Domestic,1127.751,15123.83574
+2018,E12000002,"North West",England,Gas,Domestic,2952.449,39007.93045
+2018,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2159.132,29872.80434
+2018,E12000004,"East Midlands",England,Gas,Domestic,1835.734,24959.64839
+2018,E12000005,"West Midlands",England,Gas,Domestic,2161.256,29484.38151
+2018,E12000006,East,England,Gas,Domestic,2142.504,28974.86208
+2018,E12000007,London,England,Gas,Domestic,2992.068,40874.91462
+2018,E12000008,"South East",England,Gas,Domestic,3320.981,45419.82917
+2018,E12000009,"South West",England,Gas,Domestic,1929.535,22944.18708
+2018,W92000004,Wales,Wales,Gas,Domestic,1143.026,14387.80126
+2018,S92000003,Scotland,Scotland,Gas,Domestic,2077.679,28383.02545
+2019,E12000001,"North East",England,Gas,Domestic,1134.932,15407.60302
+2019,E12000002,"North West",England,Gas,Domestic,2963.487,39692.35779
+2019,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2171.297,30351.44547
+2019,E12000004,"East Midlands",England,Gas,Domestic,1843.928,25167.52688
+2019,E12000005,"West Midlands",England,Gas,Domestic,2172.185,29879.05925
+2019,E12000006,East,England,Gas,Domestic,2153.422,29165.99894
+2019,E12000007,London,England,Gas,Domestic,2998.704,41432.96648
+2019,E12000008,"South East",England,Gas,Domestic,3340.49,45877.90661
+2019,E12000009,"South West",England,Gas,Domestic,1942.934,23487.22241
+2019,W92000004,Wales,Wales,Gas,Domestic,1151.001,14696.16473
+2019,S92000003,Scotland,Scotland,Gas,Domestic,2095.966,28849.98625
+2020,E12000001,"North East",England,Gas,Domestic,1142.379,15835.20837
+2020,E12000002,"North West",England,Gas,Domestic,2979.198,40495.18902
+2020,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2183.97,31163.83732
+2020,E12000004,"East Midlands",England,Gas,Domestic,1862.26,25949.1472
+2020,E12000005,"West Midlands",England,Gas,Domestic,2188.776,30406.11087
+2020,E12000006,East,England,Gas,Domestic,2173.706,30064.80525
+2020,E12000007,London,England,Gas,Domestic,3000.296,41848.78288
+2020,E12000008,"South East",England,Gas,Domestic,3368.378,46718.14264
+2020,E12000009,"South West",England,Gas,Domestic,1961.045,23818.44281
+2020,W92000004,Wales,Wales,Gas,Domestic,1158.047,14905.51854
+2020,S92000003,Scotland,Scotland,Gas,Domestic,2116.058,29409.78351
+2021,E12000001,"North East",England,Gas,Domestic,1150.424,15085.83886
+2021,E12000002,"North West",England,Gas,Domestic,2999.876,38393.03701
+2021,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2199.269,29429.05871
+2021,E12000004,"East Midlands",England,Gas,Domestic,1882.849,24698.43642
+2021,E12000005,"West Midlands",England,Gas,Domestic,2206.822,29231.72444
+2021,E12000006,East,England,Gas,Domestic,2196.242,28550.53538
+2021,E12000007,London,England,Gas,Domestic,3000.798,40279.01407
+2021,E12000008,"South East",England,Gas,Domestic,3400.299,44818.00375
+2021,E12000009,"South West",England,Gas,Domestic,1979.743,22277.03645
+2021,W92000004,Wales,Wales,Gas,Domestic,1164.097,14128.90948
+2021,S92000003,Scotland,Scotland,Gas,Domestic,2136.4,28278.15855
+2022,E12000001,"North East",England,Gas,Domestic,1158.606,12999.92301
+2022,E12000002,"North West",England,Gas,Domestic,3016.545,33039.47933
+2022,E12000003,"Yorkshire and The Humber",England,Gas,Domestic,2212.441,25289.69919
+2022,E12000004,"East Midlands",England,Gas,Domestic,1901.834,21536.95468
+2022,E12000005,"West Midlands",England,Gas,Domestic,2221.428,25247.10518
+2022,E12000006,East,England,Gas,Domestic,2217.992,25143.15433
+2022,E12000007,London,England,Gas,Domestic,3001.866,35792.96705
+2022,E12000008,"South East",England,Gas,Domestic,3428.042,39604.29905
+2022,E12000009,"South West",England,Gas,Domestic,1994.866,19620.17814
+2022,W92000004,Wales,Wales,Gas,Domestic,1169.171,12147.00399
+2022,S92000003,Scotland,Scotland,Gas,Domestic,2154.565,24654.48194
+2005,E12000001,"North East",England,Electricity,Non-domestic,82.182,9348.763511
+2005,E12000002,"North West",England,Electricity,Non-domestic,236.806,23114.72753
+2005,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,181.093,17032.07064
+2005,E12000004,"East Midlands",England,Electricity,Non-domestic,161.378,15294.27905
+2005,E12000005,"West Midlands",England,Electricity,Non-domestic,186.592,16938.70726
+2005,E12000006,East,England,Electricity,Non-domestic,218.023,17191.93829
+2005,E12000007,London,England,Electricity,Non-domestic,421.08,27549.65127
+2005,E12000008,"South East",England,Electricity,Non-domestic,339.902,24399.76822
+2005,E12000009,"South West",England,Electricity,Non-domestic,242.468,15811.55415
+2005,W92000004,Wales,Wales,Electricity,Non-domestic,128.443,11911.63513
+2005,S92000003,Scotland,Scotland,Electricity,Non-domestic,227.345,17113.81955
+2006,E12000001,"North East",England,Electricity,Non-domestic,82.412,9314.657385
+2006,E12000002,"North West",England,Electricity,Non-domestic,242.567,23354.8226
+2006,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,179.54,17157.17633
+2006,E12000004,"East Midlands",England,Electricity,Non-domestic,161.288,14989.14741
+2006,E12000005,"West Midlands",England,Electricity,Non-domestic,200.926,17299.68018
+2006,E12000006,East,England,Electricity,Non-domestic,217.366,16827.18554
+2006,E12000007,London,England,Electricity,Non-domestic,415.439,29142.52349
+2006,E12000008,"South East",England,Electricity,Non-domestic,337.106,24632.00673
+2006,E12000009,"South West",England,Electricity,Non-domestic,244.056,15782.8175
+2006,W92000004,Wales,Wales,Electricity,Non-domestic,125.084,11794.25746
+2006,S92000003,Scotland,Scotland,Electricity,Non-domestic,225.006,17310.74638
+2007,E12000001,"North East",England,Electricity,Non-domestic,81.974,8912.31705
+2007,E12000002,"North West",England,Electricity,Non-domestic,243.374,22213.93866
+2007,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,178.936,16082.83551
+2007,E12000004,"East Midlands",England,Electricity,Non-domestic,161.265,14119.57977
+2007,E12000005,"West Midlands",England,Electricity,Non-domestic,199.737,16557.74455
+2007,E12000006,East,England,Electricity,Non-domestic,217.407,16323.56238
+2007,E12000007,London,England,Electricity,Non-domestic,412.522,28423.36995
+2007,E12000008,"South East",England,Electricity,Non-domestic,332.954,23805.83933
+2007,E12000009,"South West",England,Electricity,Non-domestic,242.67,15227.74629
+2007,W92000004,Wales,Wales,Electricity,Non-domestic,124.182,11233.716
+2007,S92000003,Scotland,Scotland,Electricity,Non-domestic,224.814,16961.18147
+2008,E12000001,"North East",England,Electricity,Non-domestic,81.044,8537.390193
+2008,E12000002,"North West",England,Electricity,Non-domestic,235.172,22151.34855
+2008,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,177.55,16350.45923
+2008,E12000004,"East Midlands",England,Electricity,Non-domestic,157.227,14180.39788
+2008,E12000005,"West Midlands",England,Electricity,Non-domestic,195.774,15946.38998
+2008,E12000006,East,England,Electricity,Non-domestic,213.749,16201.27011
+2008,E12000007,London,England,Electricity,Non-domestic,406.307,28403.93148
+2008,E12000008,"South East",England,Electricity,Non-domestic,332.609,23942.6125
+2008,E12000009,"South West",England,Electricity,Non-domestic,246.1,14931.8045
+2008,W92000004,Wales,Wales,Electricity,Non-domestic,122.895,10959.98366
+2008,S92000003,Scotland,Scotland,Electricity,Non-domestic,220.989,16732.39707
+2009,E12000001,"North East",England,Electricity,Non-domestic,80.491,7792.93737
+2009,E12000002,"North West",England,Electricity,Non-domestic,233.165,19930.39
+2009,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,176.049,15437.85561
+2009,E12000004,"East Midlands",England,Electricity,Non-domestic,154.287,13158.00365
+2009,E12000005,"West Midlands",England,Electricity,Non-domestic,192.598,14766.25353
+2009,E12000006,East,England,Electricity,Non-domestic,212.856,15736.34141
+2009,E12000007,London,England,Electricity,Non-domestic,402.739,27709.65733
+2009,E12000008,"South East",England,Electricity,Non-domestic,330.881,23305.42847
+2009,E12000009,"South West",England,Electricity,Non-domestic,246.433,14240.67912
+2009,W92000004,Wales,Wales,Electricity,Non-domestic,124.39,10398.27076
+2009,S92000003,Scotland,Scotland,Electricity,Non-domestic,214.034,15631.88888
+2010,E12000001,"North East",England,Electricity,Non-domestic,79.842,7892.340697
+2010,E12000002,"North West",England,Electricity,Non-domestic,234.598,20777.17288
+2010,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,175.757,15676.16342
+2010,E12000004,"East Midlands",England,Electricity,Non-domestic,153.505,13075.02562
+2010,E12000005,"West Midlands",England,Electricity,Non-domestic,191.767,15004.85648
+2010,E12000006,East,England,Electricity,Non-domestic,212.191,15958.033
+2010,E12000007,London,England,Electricity,Non-domestic,399.902,28245.42533
+2010,E12000008,"South East",England,Electricity,Non-domestic,328.421,23458.74635
+2010,E12000009,"South West",England,Electricity,Non-domestic,245.421,14332.73412
+2010,W92000004,Wales,Wales,Electricity,Non-domestic,123.688,10456.65767
+2010,S92000003,Scotland,Scotland,Electricity,Non-domestic,212.172,16018.79804
+2011,E12000001,"North East",England,Electricity,Non-domestic,80.474,7471.907075
+2011,E12000002,"North West",England,Electricity,Non-domestic,233.212,18609.64133
+2011,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,178.213,15239.0667
+2011,E12000004,"East Midlands",England,Electricity,Non-domestic,155.399,12597.62382
+2011,E12000005,"West Midlands",England,Electricity,Non-domestic,192.532,14862.30211
+2011,E12000006,East,England,Electricity,Non-domestic,213.576,14953.98885
+2011,E12000007,London,England,Electricity,Non-domestic,398.524,26571.83164
+2011,E12000008,"South East",England,Electricity,Non-domestic,329.53,22660.02555
+2011,E12000009,"South West",England,Electricity,Non-domestic,245.622,13825.88389
+2011,W92000004,Wales,Wales,Electricity,Non-domestic,123.556,9938.764058
+2011,S92000003,Scotland,Scotland,Electricity,Non-domestic,211.857,15507.81376
+2012,E12000001,"North East",England,Electricity,Non-domestic,80.822,7611.045373
+2012,E12000002,"North West",England,Electricity,Non-domestic,235.5,20341.86746
+2012,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,178.868,14764.78625
+2012,E12000004,"East Midlands",England,Electricity,Non-domestic,156.901,12808.84544
+2012,E12000005,"West Midlands",England,Electricity,Non-domestic,193.265,14755.95527
+2012,E12000006,East,England,Electricity,Non-domestic,215.785,15849.5854
+2012,E12000007,London,England,Electricity,Non-domestic,397.869,27531.51876
+2012,E12000008,"South East",England,Electricity,Non-domestic,330.432,22699.93777
+2012,E12000009,"South West",England,Electricity,Non-domestic,246.35,13943.59207
+2012,W92000004,Wales,Wales,Electricity,Non-domestic,123.893,10038.3081
+2012,S92000003,Scotland,Scotland,Electricity,Non-domestic,213.204,15218.80199
+2013,E12000001,"North East",England,Electricity,Non-domestic,80.63,7767.127129
+2013,E12000002,"North West",England,Electricity,Non-domestic,236.44,20191.03178
+2013,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,179.233,15083.13981
+2013,E12000004,"East Midlands",England,Electricity,Non-domestic,158.666,13342.46599
+2013,E12000005,"West Midlands",England,Electricity,Non-domestic,195.634,14997.40265
+2013,E12000006,East,England,Electricity,Non-domestic,216.838,15799.68274
+2013,E12000007,London,England,Electricity,Non-domestic,396.77,27376.27002
+2013,E12000008,"South East",England,Electricity,Non-domestic,330.673,22744.22661
+2013,E12000009,"South West",England,Electricity,Non-domestic,247.77,13930.88791
+2013,W92000004,Wales,Wales,Electricity,Non-domestic,124.144,10366.23464
+2013,S92000003,Scotland,Scotland,Electricity,Non-domestic,213.756,15220.29662
+2014,E12000001,"North East",England,Electricity,Non-domestic,83.706,7864.750785
+2014,E12000002,"North West",England,Electricity,Non-domestic,244.407,20117.47544
+2014,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,184.946,15159.0727
+2014,E12000004,"East Midlands",England,Electricity,Non-domestic,163.958,13333.56555
+2014,E12000005,"West Midlands",England,Electricity,Non-domestic,201.561,15047.83361
+2014,E12000006,East,England,Electricity,Non-domestic,224.132,16065.22863
+2014,E12000007,London,England,Electricity,Non-domestic,404.202,26763.00005
+2014,E12000008,"South East",England,Electricity,Non-domestic,339.57,22778.56644
+2014,E12000009,"South West",England,Electricity,Non-domestic,254.892,14046.73661
+2014,W92000004,Wales,Wales,Electricity,Non-domestic,127.802,10366.71993
+2014,S92000003,Scotland,Scotland,Electricity,Non-domestic,217.505,14559.3743
+2015,E12000001,"North East",England,Electricity,Non-domestic,80.126,7833.366676
+2015,E12000002,"North West",England,Electricity,Non-domestic,232.957,20022.43219
+2015,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,177.933,15098.42247
+2015,E12000004,"East Midlands",England,Electricity,Non-domestic,157.889,13227.82126
+2015,E12000005,"West Midlands",England,Electricity,Non-domestic,193.449,15239.23834
+2015,E12000006,East,England,Electricity,Non-domestic,215.666,15620.66458
+2015,E12000007,London,England,Electricity,Non-domestic,384.302,26660.21502
+2015,E12000008,"South East",England,Electricity,Non-domestic,327.207,22489.41409
+2015,E12000009,"South West",England,Electricity,Non-domestic,244.921,13846.29886
+2015,W92000004,Wales,Wales,Electricity,Non-domestic,122.231,10203.77216
+2015,S92000003,Scotland,Scotland,Electricity,Non-domestic,212.586,15644.29659
+2016,E12000001,"North East",England,Electricity,Non-domestic,80.146,7182.105793
+2016,E12000002,"North West",England,Electricity,Non-domestic,232.869,19030.16979
+2016,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,178.105,14299.45693
+2016,E12000004,"East Midlands",England,Electricity,Non-domestic,157.945,12774.6292
+2016,E12000005,"West Midlands",England,Electricity,Non-domestic,192.914,14627.20758
+2016,E12000006,East,England,Electricity,Non-domestic,216.201,15055.91831
+2016,E12000007,London,England,Electricity,Non-domestic,385.057,25751.09386
+2016,E12000008,"South East",England,Electricity,Non-domestic,327.033,21500.40426
+2016,E12000009,"South West",England,Electricity,Non-domestic,245.855,13145.70528
+2016,W92000004,Wales,Wales,Electricity,Non-domestic,122.565,9721.579257
+2016,S92000003,Scotland,Scotland,Electricity,Non-domestic,212.476,14814.17924
+2017,E12000001,"North East",England,Electricity,Non-domestic,81.967,7392.416899
+2017,E12000002,"North West",England,Electricity,Non-domestic,235.69,19258.21067
+2017,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,182.024,14733.56104
+2017,E12000004,"East Midlands",England,Electricity,Non-domestic,160.052,13066.21609
+2017,E12000005,"West Midlands",England,Electricity,Non-domestic,196.19,14908.85875
+2017,E12000006,East,England,Electricity,Non-domestic,219.225,15434.19338
+2017,E12000007,London,England,Electricity,Non-domestic,387.956,25757.04119
+2017,E12000008,"South East",England,Electricity,Non-domestic,332.156,22012.87417
+2017,E12000009,"South West",England,Electricity,Non-domestic,250.133,13497.86508
+2017,W92000004,Wales,Wales,Electricity,Non-domestic,124.562,9820.486438
+2017,S92000003,Scotland,Scotland,Electricity,Non-domestic,215.985,15096.84334
+2018,E12000001,"North East",England,Electricity,Non-domestic,83.558,7417.530983
+2018,E12000002,"North West",England,Electricity,Non-domestic,238.668,19225.39065
+2018,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,186.853,14810.57586
+2018,E12000004,"East Midlands",England,Electricity,Non-domestic,163.585,13025.08248
+2018,E12000005,"West Midlands",England,Electricity,Non-domestic,200.858,14888.65268
+2018,E12000006,East,England,Electricity,Non-domestic,222.362,15336.96122
+2018,E12000007,London,England,Electricity,Non-domestic,393.17,25669.04541
+2018,E12000008,"South East",England,Electricity,Non-domestic,336.29,21983.95968
+2018,E12000009,"South West",England,Electricity,Non-domestic,253.447,13495.39817
+2018,W92000004,Wales,Wales,Electricity,Non-domestic,125.691,9813.199448
+2018,S92000003,Scotland,Scotland,Electricity,Non-domestic,217.167,14923.95847
+2019,E12000001,"North East",England,Electricity,Non-domestic,83.028,7245.150104
+2019,E12000002,"North West",England,Electricity,Non-domestic,238.953,18726.86506
+2019,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,186.515,14555.40257
+2019,E12000004,"East Midlands",England,Electricity,Non-domestic,163.608,12743.92483
+2019,E12000005,"West Midlands",England,Electricity,Non-domestic,201.507,14430.94474
+2019,E12000006,East,England,Electricity,Non-domestic,223.024,15039.36068
+2019,E12000007,London,England,Electricity,Non-domestic,392.339,24995.97698
+2019,E12000008,"South East",England,Electricity,Non-domestic,336.564,21508.69329
+2019,E12000009,"South West",England,Electricity,Non-domestic,253.13,13089.19598
+2019,W92000004,Wales,Wales,Electricity,Non-domestic,125.855,9749.75129
+2019,S92000003,Scotland,Scotland,Electricity,Non-domestic,216.929,14441.66665
+2020,E12000001,"North East",England,Electricity,Non-domestic,83.029,6407.729165
+2020,E12000002,"North West",England,Electricity,Non-domestic,239.249,16565.58627
+2020,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,186.631,12889.05604
+2020,E12000004,"East Midlands",England,Electricity,Non-domestic,163.604,11306.21174
+2020,E12000005,"West Midlands",England,Electricity,Non-domestic,201.255,12530.03835
+2020,E12000006,East,England,Electricity,Non-domestic,222.699,13358.28936
+2020,E12000007,London,England,Electricity,Non-domestic,391.19,21039.46603
+2020,E12000008,"South East",England,Electricity,Non-domestic,335.867,19090.28188
+2020,E12000009,"South West",England,Electricity,Non-domestic,252.805,11540.05764
+2020,W92000004,Wales,Wales,Electricity,Non-domestic,125.57,8507.675145
+2020,S92000003,Scotland,Scotland,Electricity,Non-domestic,216.899,12578.11236
+2021,E12000001,"North East",England,Electricity,Non-domestic,83.424,6622.418654
+2021,E12000002,"North West",England,Electricity,Non-domestic,240.819,17233.45814
+2021,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,187.023,13573.27375
+2021,E12000004,"East Midlands",England,Electricity,Non-domestic,163.784,12038.29259
+2021,E12000005,"West Midlands",England,Electricity,Non-domestic,201.207,13235.26042
+2021,E12000006,East,England,Electricity,Non-domestic,223.952,13921.21191
+2021,E12000007,London,England,Electricity,Non-domestic,393.459,22086.07644
+2021,E12000008,"South East",England,Electricity,Non-domestic,336.882,20051.46677
+2021,E12000009,"South West",England,Electricity,Non-domestic,252.975,12010.19824
+2021,W92000004,Wales,Wales,Electricity,Non-domestic,126.081,9049.424755
+2021,S92000003,Scotland,Scotland,Electricity,Non-domestic,217.899,13556.65369
+2022,E12000001,"North East",England,Electricity,Non-domestic,83.812,6529.688452
+2022,E12000002,"North West",England,Electricity,Non-domestic,241.669,17083.21429
+2022,E12000003,"Yorkshire and The Humber",England,Electricity,Non-domestic,187.252,13333.83981
+2022,E12000004,"East Midlands",England,Electricity,Non-domestic,165.229,11867.21163
+2022,E12000005,"West Midlands",England,Electricity,Non-domestic,202.302,13134.00256
+2022,E12000006,East,England,Electricity,Non-domestic,225.341,13880.87949
+2022,E12000007,London,England,Electricity,Non-domestic,394.028,22770.94184
+2022,E12000008,"South East",England,Electricity,Non-domestic,339.467,20190.27972
+2022,E12000009,"South West",England,Electricity,Non-domestic,253.836,11940.1802
+2022,W92000004,Wales,Wales,Electricity,Non-domestic,126.105,8787.930901
+2022,S92000003,Scotland,Scotland,Electricity,Non-domestic,219.042,13436.44898
+2005,E12000001,"North East",England,Gas,Non-domestic,16.219,13952.1582
+2005,E12000002,"North West",England,Gas,Non-domestic,48.871,35926.28779
+2005,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,36.997,30648.96599
+2005,E12000004,"East Midlands",England,Gas,Non-domestic,28.502,18936.39939
+2005,E12000005,"West Midlands",England,Gas,Non-domestic,36.397,22962.79222
+2005,E12000006,East,England,Gas,Non-domestic,33.267,20943.31335
+2005,E12000007,London,England,Gas,Non-domestic,60.802,27213.85181
+2005,E12000008,"South East",England,Gas,Non-domestic,58.644,29675.24355
+2005,E12000009,"South West",England,Gas,Non-domestic,27.803,16247.30805
+2005,W92000004,Wales,Wales,Gas,Non-domestic,16.083,14422.03499
+2005,S92000003,Scotland,Scotland,Gas,Non-domestic,34.339,25613.53925
+2006,E12000001,"North East",England,Gas,Non-domestic,15.71,12316.6753
+2006,E12000002,"North West",England,Gas,Non-domestic,46.55,30641.61347
+2006,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,35.09,26897.67272
+2006,E12000004,"East Midlands",England,Gas,Non-domestic,26.946,17491.82607
+2006,E12000005,"West Midlands",England,Gas,Non-domestic,34.045,21172.19312
+2006,E12000006,East,England,Gas,Non-domestic,31.841,19765.88829
+2006,E12000007,London,England,Gas,Non-domestic,58.2,26006.73279
+2006,E12000008,"South East",England,Gas,Non-domestic,56.033,23669.05891
+2006,E12000009,"South West",England,Gas,Non-domestic,26.482,14304.85417
+2006,W92000004,Wales,Wales,Gas,Non-domestic,15.464,12802.77605
+2006,S92000003,Scotland,Scotland,Gas,Non-domestic,32.532,24468.20717
+2007,E12000001,"North East",England,Gas,Non-domestic,14.665,11632.90182
+2007,E12000002,"North West",England,Gas,Non-domestic,42.951,30007.6474
+2007,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,31.999,26356.32049
+2007,E12000004,"East Midlands",England,Gas,Non-domestic,24.637,16412.8435
+2007,E12000005,"West Midlands",England,Gas,Non-domestic,31.209,20502.45242
+2007,E12000006,East,England,Gas,Non-domestic,29.286,18907.86917
+2007,E12000007,London,England,Gas,Non-domestic,53.628,24428.743
+2007,E12000008,"South East",England,Gas,Non-domestic,52.414,23253.35905
+2007,E12000009,"South West",England,Gas,Non-domestic,24.973,13906.13848
+2007,W92000004,Wales,Wales,Gas,Non-domestic,14.229,12100.1786
+2007,S92000003,Scotland,Scotland,Gas,Non-domestic,31.222,25120.63009
+2008,E12000001,"North East",England,Gas,Non-domestic,13.705,10631.88816
+2008,E12000002,"North West",England,Gas,Non-domestic,39.873,27334.99693
+2008,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,29.269,24025.9412
+2008,E12000004,"East Midlands",England,Gas,Non-domestic,22.582,15395.19642
+2008,E12000005,"West Midlands",England,Gas,Non-domestic,28.798,18330.73514
+2008,E12000006,East,England,Gas,Non-domestic,26.727,18723.05759
+2008,E12000007,London,England,Gas,Non-domestic,49.67,24271.64779
+2008,E12000008,"South East",England,Gas,Non-domestic,48.155,22149.68481
+2008,E12000009,"South West",England,Gas,Non-domestic,23.025,12598.7841
+2008,W92000004,Wales,Wales,Gas,Non-domestic,12.996,11429.53033
+2008,S92000003,Scotland,Scotland,Gas,Non-domestic,29.41,24083.11405
+2009,E12000001,"North East",England,Gas,Non-domestic,12.213,9465.214016
+2009,E12000002,"North West",England,Gas,Non-domestic,34.993,25894.91566
+2009,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,25.82,22131.99888
+2009,E12000004,"East Midlands",England,Gas,Non-domestic,20.115,14770.97494
+2009,E12000005,"West Midlands",England,Gas,Non-domestic,25.502,16279.37252
+2009,E12000006,East,England,Gas,Non-domestic,24.177,16964.88297
+2009,E12000007,London,England,Gas,Non-domestic,44.833,22447.84397
+2009,E12000008,"South East",England,Gas,Non-domestic,42.551,19166.99396
+2009,E12000009,"South West",England,Gas,Non-domestic,20.911,11425.07058
+2009,W92000004,Wales,Wales,Gas,Non-domestic,11.516,10402.71881
+2009,S92000003,Scotland,Scotland,Gas,Non-domestic,25.848,20377.71647
+2010,E12000001,"North East",England,Gas,Non-domestic,11.923,9478.474684
+2010,E12000002,"North West",England,Gas,Non-domestic,34.101,26673.46352
+2010,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,25.578,22541.14933
+2010,E12000004,"East Midlands",England,Gas,Non-domestic,19.904,14815.58319
+2010,E12000005,"West Midlands",England,Gas,Non-domestic,24.96,16743.35704
+2010,E12000006,East,England,Gas,Non-domestic,23.978,17361.38799
+2010,E12000007,London,England,Gas,Non-domestic,44.259,22721.97481
+2010,E12000008,"South East",England,Gas,Non-domestic,41.931,21256.89879
+2010,E12000009,"South West",England,Gas,Non-domestic,20.64,11367.80347
+2010,W92000004,Wales,Wales,Gas,Non-domestic,11.242,10327.31094
+2010,S92000003,Scotland,Scotland,Gas,Non-domestic,25.381,22859.96059
+2011,E12000001,"North East",England,Gas,Non-domestic,11.504,8767.820108
+2011,E12000002,"North West",England,Gas,Non-domestic,32.543,26260.65255
+2011,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,25.008,21876.54765
+2011,E12000004,"East Midlands",England,Gas,Non-domestic,19.356,14306.56161
+2011,E12000005,"West Midlands",England,Gas,Non-domestic,24.422,16257.78216
+2011,E12000006,East,England,Gas,Non-domestic,23.237,16373.88054
+2011,E12000007,London,England,Gas,Non-domestic,42.658,21837.31033
+2011,E12000008,"South East",England,Gas,Non-domestic,40.35,20065.41435
+2011,E12000009,"South West",England,Gas,Non-domestic,19.832,10870.54518
+2011,W92000004,Wales,Wales,Gas,Non-domestic,10.848,9690.910229
+2011,S92000003,Scotland,Scotland,Gas,Non-domestic,24.678,22178.96042
+2012,E12000001,"North East",England,Gas,Non-domestic,11.496,8591.449543
+2012,E12000002,"North West",England,Gas,Non-domestic,31.961,26238.13327
+2012,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,24.382,22185.40113
+2012,E12000004,"East Midlands",England,Gas,Non-domestic,18.869,14341.80856
+2012,E12000005,"West Midlands",England,Gas,Non-domestic,23.675,16072.54597
+2012,E12000006,East,England,Gas,Non-domestic,22.716,15793.52823
+2012,E12000007,London,England,Gas,Non-domestic,41.981,21378.14939
+2012,E12000008,"South East",England,Gas,Non-domestic,39.926,18699.51696
+2012,E12000009,"South West",England,Gas,Non-domestic,19.9,11019.23632
+2012,W92000004,Wales,Wales,Gas,Non-domestic,10.763,9370.888434
+2012,S92000003,Scotland,Scotland,Gas,Non-domestic,24.605,21729.26933
+2013,E12000001,"North East",England,Gas,Non-domestic,11.668,8600.366408
+2013,E12000002,"North West",England,Gas,Non-domestic,31.817,25618.19036
+2013,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,24.363,22043.24258
+2013,E12000004,"East Midlands",England,Gas,Non-domestic,18.999,13974.92457
+2013,E12000005,"West Midlands",England,Gas,Non-domestic,23.825,16287.77497
+2013,E12000006,East,England,Gas,Non-domestic,22.933,15363.72465
+2013,E12000007,London,England,Gas,Non-domestic,42.515,20881.64147
+2013,E12000008,"South East",England,Gas,Non-domestic,40.038,18218.34417
+2013,E12000009,"South West",England,Gas,Non-domestic,20.011,10759.56065
+2013,W92000004,Wales,Wales,Gas,Non-domestic,10.769,8976.152538
+2013,S92000003,Scotland,Scotland,Gas,Non-domestic,24.23,20574.4034
+2014,E12000001,"North East",England,Gas,Non-domestic,11.415,8340.662651
+2014,E12000002,"North West",England,Gas,Non-domestic,31.213,26231.93908
+2014,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,24.178,22879.82206
+2014,E12000004,"East Midlands",England,Gas,Non-domestic,18.937,14253.32997
+2014,E12000005,"West Midlands",England,Gas,Non-domestic,23.645,17405.50816
+2014,E12000006,East,England,Gas,Non-domestic,22.397,15896.53848
+2014,E12000007,London,England,Gas,Non-domestic,42.273,21482.13685
+2014,E12000008,"South East",England,Gas,Non-domestic,39.923,18947.86285
+2014,E12000009,"South West",England,Gas,Non-domestic,19.764,11771.86214
+2014,W92000004,Wales,Wales,Gas,Non-domestic,10.671,9359.182862
+2014,S92000003,Scotland,Scotland,Gas,Non-domestic,23.852,20441.45084
+2015,E12000001,"North East",England,Gas,Non-domestic,11.034,8274.619143
+2015,E12000002,"North West",England,Gas,Non-domestic,30.052,24503.42927
+2015,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,23.535,20014.71529
+2015,E12000004,"East Midlands",England,Gas,Non-domestic,18.446,14093.13249
+2015,E12000005,"West Midlands",England,Gas,Non-domestic,23.209,17287.95843
+2015,E12000006,East,England,Gas,Non-domestic,22.078,14601.67856
+2015,E12000007,London,England,Gas,Non-domestic,41.322,20241.82043
+2015,E12000008,"South East",England,Gas,Non-domestic,38.915,17938.03253
+2015,E12000009,"South West",England,Gas,Non-domestic,19.143,11144.19545
+2015,W92000004,Wales,Wales,Gas,Non-domestic,10.248,8963.42217
+2015,S92000003,Scotland,Scotland,Gas,Non-domestic,23.661,20149.52886
+2016,E12000001,"North East",England,Gas,Non-domestic,11.233,8073.919284
+2016,E12000002,"North West",England,Gas,Non-domestic,30.483,23867.785
+2016,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,23.56,19667.48623
+2016,E12000004,"East Midlands",England,Gas,Non-domestic,18.511,13808.51269
+2016,E12000005,"West Midlands",England,Gas,Non-domestic,23.477,16850.03761
+2016,E12000006,East,England,Gas,Non-domestic,21.963,13081.60697
+2016,E12000007,London,England,Gas,Non-domestic,41.2,19870.69015
+2016,E12000008,"South East",England,Gas,Non-domestic,38.873,17676.13727
+2016,E12000009,"South West",England,Gas,Non-domestic,19.291,11196.34229
+2016,W92000004,Wales,Wales,Gas,Non-domestic,10.328,8908.381098
+2016,S92000003,Scotland,Scotland,Gas,Non-domestic,23.742,19660.53906
+2017,E12000001,"North East",England,Gas,Non-domestic,11.187,8265.772424
+2017,E12000002,"North West",England,Gas,Non-domestic,31.031,25178.30102
+2017,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,23.977,20376.88941
+2017,E12000004,"East Midlands",England,Gas,Non-domestic,18.785,14651.65888
+2017,E12000005,"West Midlands",England,Gas,Non-domestic,23.945,16362.75262
+2017,E12000006,East,England,Gas,Non-domestic,22.375,12965.62262
+2017,E12000007,London,England,Gas,Non-domestic,41.7,20277.823
+2017,E12000008,"South East",England,Gas,Non-domestic,39.156,18309.41201
+2017,E12000009,"South West",England,Gas,Non-domestic,19.633,11469.38297
+2017,W92000004,Wales,Wales,Gas,Non-domestic,10.562,9725.434177
+2017,S92000003,Scotland,Scotland,Gas,Non-domestic,24.25,19711.63273
+2018,E12000001,"North East",England,Gas,Non-domestic,11.734,8482.80624
+2018,E12000002,"North West",England,Gas,Non-domestic,32.015,25575.97318
+2018,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,24.801,20668.93667
+2018,E12000004,"East Midlands",England,Gas,Non-domestic,19.624,15271.42499
+2018,E12000005,"West Midlands",England,Gas,Non-domestic,25.098,16613.9491
+2018,E12000006,East,England,Gas,Non-domestic,23.023,13887.96147
+2018,E12000007,London,England,Gas,Non-domestic,43.834,20352.64337
+2018,E12000008,"South East",England,Gas,Non-domestic,40.736,18469.67576
+2018,E12000009,"South West",England,Gas,Non-domestic,20.47,11597.92977
+2018,W92000004,Wales,Wales,Gas,Non-domestic,11.006,9696.066803
+2018,S92000003,Scotland,Scotland,Gas,Non-domestic,25.032,19341.09134
+2019,E12000001,"North East",England,Gas,Non-domestic,11.175,8345.476831
+2019,E12000002,"North West",England,Gas,Non-domestic,30.825,25265.47328
+2019,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,23.285,20048.63367
+2019,E12000004,"East Midlands",England,Gas,Non-domestic,18.733,14765.81869
+2019,E12000005,"West Midlands",England,Gas,Non-domestic,23.964,15587.44896
+2019,E12000006,East,England,Gas,Non-domestic,21.968,13238.71925
+2019,E12000007,London,England,Gas,Non-domestic,41.837,19786.3479
+2019,E12000008,"South East",England,Gas,Non-domestic,38.802,17590.39706
+2019,E12000009,"South West",England,Gas,Non-domestic,19.5,11219.52707
+2019,W92000004,Wales,Wales,Gas,Non-domestic,10.372,9241.000112
+2019,S92000003,Scotland,Scotland,Gas,Non-domestic,23.851,19156.53255
+2020,E12000001,"North East",England,Gas,Non-domestic,11.154,8740.122248
+2020,E12000002,"North West",England,Gas,Non-domestic,30.907,25899.2311
+2020,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,23.596,20172.60828
+2020,E12000004,"East Midlands",England,Gas,Non-domestic,18.999,15324.58513
+2020,E12000005,"West Midlands",England,Gas,Non-domestic,23.797,15729.32533
+2020,E12000006,East,England,Gas,Non-domestic,22.404,13986.77817
+2020,E12000007,London,England,Gas,Non-domestic,41.072,19874.123
+2020,E12000008,"South East",England,Gas,Non-domestic,39.457,18455.81832
+2020,E12000009,"South West",England,Gas,Non-domestic,19.719,11654.75703
+2020,W92000004,Wales,Wales,Gas,Non-domestic,10.379,9804.279823
+2020,S92000003,Scotland,Scotland,Gas,Non-domestic,23.68,19508.9506
+2021,E12000001,"North East",England,Gas,Non-domestic,11.438,8786.88096
+2021,E12000002,"North West",England,Gas,Non-domestic,31.061,26037.56659
+2021,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,23.919,20082.39304
+2021,E12000004,"East Midlands",England,Gas,Non-domestic,19.024,15227.95259
+2021,E12000005,"West Midlands",England,Gas,Non-domestic,23.757,15802.54797
+2021,E12000006,East,England,Gas,Non-domestic,22.261,13888.21327
+2021,E12000007,London,England,Gas,Non-domestic,41.881,20087.42991
+2021,E12000008,"South East",England,Gas,Non-domestic,39.232,17951.669
+2021,E12000009,"South West",England,Gas,Non-domestic,19.689,11483.22361
+2021,W92000004,Wales,Wales,Gas,Non-domestic,10.58,9470.429293
+2021,S92000003,Scotland,Scotland,Gas,Non-domestic,24.046,19067.85689
+2022,E12000001,"North East",England,Gas,Non-domestic,10.53,8117.429798
+2022,E12000002,"North West",England,Gas,Non-domestic,28.398,24060.25469
+2022,E12000003,"Yorkshire and The Humber",England,Gas,Non-domestic,21.635,18934.77822
+2022,E12000004,"East Midlands",England,Gas,Non-domestic,17.598,15105.20363
+2022,E12000005,"West Midlands",England,Gas,Non-domestic,21.914,15406.5777
+2022,E12000006,East,England,Gas,Non-domestic,20.366,13711.24587
+2022,E12000007,London,England,Gas,Non-domestic,39.524,19576.69214
+2022,E12000008,"South East",England,Gas,Non-domestic,35.662,16541.96926
+2022,E12000009,"South West",England,Gas,Non-domestic,18.14,10846.93273
+2022,W92000004,Wales,Wales,Gas,Non-domestic,9.828,8932.4099
+2022,S92000003,Scotland,Scotland,Gas,Non-domestic,22.208,18979.58444
